@@ -334,8 +334,8 @@ ninja.data = [{
           description: "",
           section: "Talks",handler: () => {
               window.location.href = "/talks/2026/09-eurocall-wang/";
-            },},{id: "talks-six-year-longitudinal-development-of-french-l2-proficiency-in-german-speaking-belgium",
-          title: 'Six-year longitudinal development of French L2 proficiency in German-speaking Belgium',
+            },},{id: "talks-immersion-beyond-selection-six-years-of-l2-french-development-in-ostbelgien",
+          title: 'Immersion beyond selection: six years of L2 French development in Ostbelgien',
           description: "",
           section: "Talks",handler: () => {
               window.location.href = "/talks/2026/10-lsb/";

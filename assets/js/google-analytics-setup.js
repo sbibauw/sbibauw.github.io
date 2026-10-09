@@ -401,7 +401,7 @@ gtag("config", "");
 
       
       
-        Last updated:  5 August 2026.
+        Last updated:  9 October 2026.
       
     </div>
   </footer>
