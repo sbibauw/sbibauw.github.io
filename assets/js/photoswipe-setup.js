@@ -405,7 +405,7 @@ photoswipe.init();
 
       
       
-        Last updated:  9 October 2026.
+        Last updated:  1 December 2026.
       
     </div>
   </footer>

@@ -42,6 +42,11 @@ ninja.data = [{
           description: "FNRS-FRFC research project from 2008 to 2010 at UCLouvain",
           section: "Projects",handler: () => {
               window.location.href = "/projects/2010-frfc/";
+            },},{id: "projects-task-based-dialogue-systems-for-language-learning",
+          title: 'Task-based dialogue systems for language learning',
+          description: "Doctoral research project at KU Leuven, funded by a SENESCYT scholarship (Ecuador)",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/2014-phd/";
             },},{id: "projects-cats",
           title: 'CATS',
           description: "FDP research project • Funded by UCLouvain • Generative AI application for generating contexts for specialized vocabulary acquisition (PI: Thomas François)",
@@ -52,16 +57,16 @@ ninja.data = [{
           description: "CDR research project • Funded by FNRS • Developing the LanguageLab web interface",
           section: "Projects",handler: () => {
               window.location.href = "/projects/2024-cdr/";
-            },},{id: "projects-task-based-dialogue-systems-for-language-learning",
-          title: 'Task-based dialogue systems for language learning',
-          description: "Doctoral research project at KU Leuven, funded by a SENESCYT scholarship (Ecuador)",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/2014-phd/";
             },},{id: "projects-enhancing-efl-learners-speaking-ability-through-chatbot-assisted-dynamic-assessment-powered-by-llms",
           title: 'Enhancing EFL learners’ speaking ability through chatbot-assisted dynamic assessment powered by LLMs',
           description: "Doctoral research project by Zhaori Wang • Joint PhD KU Leuven-UCLouvain • Funded by CSC",
           section: "Projects",handler: () => {
               window.location.href = "/projects/2024-zhaori/";
+            },},{id: "projects-how-generative-ai-is-shaping-human-language",
+          title: 'How Generative AI is Shaping Human Language',
+          description: "ARC research project • Funded by FWB/UCLouvain • Insights from post-AI language use, language learning, and critical literacy (Spokesperson: Thomas François)",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/2026-arc/";
             },},{id: "talks-conversational-agents-for-language-learning-state-of-the-art-and-avenues-for-research-on-task-based-agents",
           title: 'Conversational agents for language learning: state of the art and avenues for research...',
           description: "",
@@ -246,14 +251,14 @@ ninja.data = [{
           description: "",
           section: "Talks",handler: () => {
               window.location.href = "/talks/2024/10-hanu/";
-            },},{id: "talks-keynote-at-the-international-conference-shifting-boundaries-ai-and-human-interactions-redefining-reality-shai-looking-back-looking-forward-from-dialogue-based-call-to-llm-chatbots-for-language-learning-universitá-di-napoli-l-orientale-naples",
+            },},{id: "talks-keynote-at-the-international-conference-shifting-boundaries-ai-and-human-interactions-redefining-reality-shai-looking-back-looking-forward-from-dialogue-based-call-to-llm-chatbots-for-language-learning-università-di-napoli-l-orientale-naples",
           title: 'Keynote at the International Conference Shifting Boundaries: AI and Human Interactions Redefining Reality...',
           description: "",
-          section: "Talks",},{id: "talks-keynote-at-journée-du-français-intelligence-artificielle-et-langues-au-delà-du-blabla-intelligence-artificielle-et-activités-intelligentes-pour-la-classe-de-français-with-michel-boiron-eeckout-academy-ku-leuven-kulak-kortrijk",
+          section: "Talks",},{id: "talks-keynote-at-journée-du-français-intelligence-artificielle-et-langues-au-delà-du-blabla-intelligence-artificielle-et-activités-intelligentes-pour-la-classe-de-français-with-michel-boiron-eekhout-academy-ku-leuven-kulak-kortrijk",
           title: 'Keynote at Journée du français: Intelligence artificielle et langues : au-delà du blabla...',
           description: "",
-          section: "Talks",},{id: "talks-keynote-at-prix-de-l-abpf-ia-et-apprentissage-du-français-moins-de-buzz-plus-d-humain-ulb-brussels",
-          title: 'Keynote at Prix de l’ABPF: IA et apprentissage du français : moins de...',
+          section: "Talks",},{id: "talks-keynote-at-prix-de-l-abpf-intelligence-artificielle-en-classe-de-français-au-delà-du-blabla-ulb-brussels",
+          title: 'Keynote at Prix de l’ABPF: Intelligence artificielle en (classe de) français : au-delà...',
           description: "",
           section: "Talks",},{id: "talks-ai-vs-human-task-based-tutoring-engagement-perceptions-and-written-fluency",
           title: 'AI vs Human Task-based Tutoring: Engagement, perceptions and written fluency',
@@ -317,7 +322,7 @@ ninja.data = [{
           section: "Talks",handler: () => {
               window.location.href = "/talks/2026/06-eurocall-spring/";
             },},{id: "talks-plus-engagés-pas-plus-motivés-interactivité-et-agentivité-chez-des-apprenants-du-français-en-dialogue-avec-des-chatbots",
-          title: 'Plus engagés, pas plus motivés~: interactivité et agentivité chez des apprenants du français...',
+          title: 'Plus engagés, pas plus motivés : interactivité et agentivité chez des apprenants du français...',
           description: "",
           section: "Talks",handler: () => {
               window.location.href = "/talks/2026/07-ref/";
@@ -339,6 +344,16 @@ ninja.data = [{
           description: "",
           section: "Talks",handler: () => {
               window.location.href = "/talks/2026/10-lsb/";
+            },},{id: "talks-family-configurations-and-bilingual-writing-skills-among-children-from-chinese-immigrant-families-in-french-speaking-belgium",
+          title: 'Family Configurations and Bilingual Writing Skills among Children from Chinese Immigrant Families in...',
+          description: "",
+          section: "Talks",handler: () => {
+              window.location.href = "/talks/2026/10-lsb-cui/";
+            },},{id: "talks-systematic-literature-review-and-meta-analysis",
+          title: 'Systematic Literature Review and Meta-Analysis',
+          description: "",
+          section: "Talks",handler: () => {
+              window.location.href = "/talks/2026/11-apcal/";
             },},{id: "teachings-didactique-du-français-langue-étrangère",
           title: 'Didactique du français langue étrangère',
           description: "",
