@@ -71,7 +71,7 @@
                   </a>
                 {% endif %}
                 {% if item.with %}
-                  <div class="float-right with">with {{ item.with }}</div>
+                  <div class="float-right with">with {{ item.with | join: ', ' }}</div>
                 {% endif %}
                 {% if item.abstract %}
                   {% comment %} </summary> {% endcomment %}

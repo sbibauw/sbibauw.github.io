@@ -6,7 +6,7 @@ description: Doctoral research project by Zhaori Wang • Joint PhD KU Leuven-UC
 redirect: https://itec.kuleuven-kulak.be/phd-project-on-using-chatbot-assisted-dynamic-assessment-to-promote-chinese-efl-learners-oral-proficiency-by-zhaori-wang/
 importance: 3
 date: 2024-10-01
-end: 2024-09-30
+end: 2028-09-30
 period: 2024-2028
 category: Current
 published: true

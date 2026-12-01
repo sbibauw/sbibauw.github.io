@@ -8,7 +8,7 @@ location: UCLouvain
 address:
   city: Louvain-la-Neuve
   country: Belgium
-date: 2026-10-11 09:30:00-0400
-date_end: 2026-10-11 17:00:00-0400
+date: 2026-10-09 09:30:00+0200
+date_end: 2026-10-09 10:00:00+0200
 # abstract: >
 ---

@@ -5,7 +5,7 @@ type: Keynote
 with: Michel Boiron
 event: Journée du français / Dag van Frans
 event_url: https://aanbod.eekhoutacademy.be/course/ANX9Wd
-location: Eeckhout Academy, KU Leuven Kulak
+location: Eekhout Academy, KU Leuven Kulak
 address:
   city: Kortrijk
   country: Belgium
@@ -15,4 +15,4 @@ related_posts: false
 published: true
 ---
 
-Keynote at [Journée du français](https://aanbod.eekhoutacademy.be/course/ANX9Wd): _Intelligence artificielle et langues : au-delà du blabla_ / _Intelligence artificielle et activités intelligentes pour la classe de français ?_ with Michel Boiron (Eeckout Academy, KU Leuven Kulak, Kortrijk).
+Keynote at [Journée du français](https://aanbod.eekhoutacademy.be/course/ANX9Wd): _Intelligence artificielle et langues : au-delà du blabla_ / _Intelligence artificielle et activités intelligentes pour la classe de français ?_ with Michel Boiron (Eekhout Academy, KU Leuven Kulak, Kortrijk).

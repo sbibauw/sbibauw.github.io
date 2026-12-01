@@ -13,4 +13,4 @@ related_posts: false
 published: true
 ---
 
-Keynote at [Prix de l'ABPF](https://abpf.be/): _IA et apprentissage du français : moins de buzz, plus d'humain_ (ULB, Brussels).
+Keynote at [Prix de l'ABPF](https://abpf.be/): _Intelligence artificielle en (classe de) français : au-delà du blabla_ (ULB, Brussels).

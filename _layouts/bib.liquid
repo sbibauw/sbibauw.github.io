@@ -163,7 +163,7 @@
       {% capture entrytype %}In <em>{{ entry.booktitle }}</em>{% endcapture %}
     {% elsif thesis contains entry.type %}
       {% if entry.type == 'phdthesis' %}
-        {% capture entrytype %}<em>Doctoral disseration</em>{{ ", " }}{{ entry.school }}{% endcapture %}
+        {% capture entrytype %}<em>Doctoral dissertation</em>{{ ", " }}{{ entry.school }}{% endcapture %}
       {% else %}
         {% capture entrytype %}{{ entry.school }}{% endcapture %}
       {% endif %}
