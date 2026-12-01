@@ -183,7 +183,7 @@ The site specializes in:
 When deploying to services like Netlify:
 
 - `JEKYLL_ENV=production`
-- `RUBY_VERSION=3.3.5` (or current version in deploy workflow)
+- `RUBY_VERSION=3.3` (or current version in deploy workflow)
 
 ## Troubleshooting
 
