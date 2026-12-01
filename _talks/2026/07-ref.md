@@ -1,6 +1,6 @@
 ---
 title: >
-  Plus engagés, pas plus motivés~: interactivité et agentivité chez des apprenants du français en dialogue avec des chatbots
+  Plus engagés, pas plus motivés : interactivité et agentivité chez des apprenants du français en dialogue avec des chatbots
 type: Paper
 event: REF 2026
 event_url: https://ref2026.evenement.usherbrooke.ca/?page_id=1062
