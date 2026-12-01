@@ -1,7 +1,7 @@
 ---
 title: >
   (Non-)Use of AI in Foreign Language Education: From Theory to Practice
-type: Keynote
+type: Invited talk
 event: Second TEAL Workshop
 event_url: https://www.universiteitleiden.nl/en/events/2026/06/second-teal-workshop
 location: Universiteit Leiden
